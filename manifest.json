@@ -1,0 +1,15 @@
+{
+  "name": "U番・製番 情報共有アプリ",
+  "short_name": "U番情報共有",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#a8d5ec",
+  "theme_color": "#1e40af",
+  "icons": [
+    {
+      "src": "./icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
